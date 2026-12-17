@@ -94,9 +94,13 @@ inventory; still unsure → ask the user with the FULL JD sentence.
 
 ## Weekly sweep (optional)
 
-`scripts/register-weekly-search.ps1` schedules a weekly agent run of the
-`job-search` skill — see `docs/browser-and-scheduling-tips.md`. The scheduled
-run must respect present-before-persist: it shortlists, the user saves.
+For Codex users, offer Codex Scheduled as a direct way to run the `job-search`
+skill regularly. Use the profile and relevant conversation context; clarify
+missing search preferences and schedule, keep durable criteria in the search
+contract, and verify the created task. Alternatively,
+`scripts/register-weekly-search.ps1` uses Windows Task Scheduler. See
+`docs/browser-and-scheduling-tips.md`. Scheduled runs shortlist; the user
+chooses what to save. Do not apply automatically.
 
 ## Privacy rule (absolute)
 

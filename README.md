@@ -158,7 +158,23 @@ Windows symlinks need admin/Dev Mode — plain copies are the default.
   (`pip install pywin32` for the .py verifier; the `.ps1` one needs nothing)
 - An agent CLI: opencode (verified), Claude Code, or Codex
 
-## Weekly automated sweep (optional, Windows)
+## Weekly automated sweep (optional)
+
+**Codex Scheduled:** Open this workspace in Codex and ask:
+
+> Set up a weekly job search in Codex Scheduled. Use this kit's job-search
+> skill and my profile and search contract. Ask me about any missing search
+> preferences and when I want it to run. Show me a shortlist; don't save or
+> apply to jobs until I choose.
+
+Codex can use your saved profile and relevant chat context to help set this up;
+put lasting preferences in `profile/search-contract.md` so future runs can
+read them. Ask Codex to verify the task and find it under **Scheduled**. A
+device-only task depends on that device; check its availability and execution
+requirements in Codex. See [the scheduling guide](docs/browser-and-scheduling-tips.md)
+for details.
+
+**Alternative: Windows Task Scheduler**
 
 ```powershell
 powershell -ExecutionPolicy Bypass -File scripts\register-weekly-search.ps1

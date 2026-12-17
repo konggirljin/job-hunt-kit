@@ -163,6 +163,10 @@ track**, and that the AI shortlists but *they* decide.
 
 - **Weekly sweep:** `powershell -File scripts\register-weekly-search.ps1`
   (Windows scheduler) — see `docs/browser-and-scheduling-tips.md`.
+- **Codex Scheduled:** if the user uses Codex, mention they can ask it to set
+  up recurring job searches directly. Use the job-search skill and profile;
+  clarify missing preferences and schedule, verify the task, and explain where
+  to find it. See `docs/browser-and-scheduling-tips.md`.
 - **Chrome control (Codex):** let the AI fill forms up to the final click —
   same doc.
 

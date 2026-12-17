@@ -130,7 +130,20 @@ Windows 符號連結需要管理員／開發者模式——直接用複製即可
   （`.py` 驗證器需 `pip install pywin32`；`.ps1` 版零依賴）
 - agent CLI：opencode（已驗證）、Claude Code 或 Codex
 
-## 每週自動掃描（選用，限 Windows）
+## 每週自動掃描（選用）
+
+**Codex Scheduled 定時任務：** 在 Codex 開啟此工作區，直接說：
+
+> 請幫我在 Codex Scheduled 設定每週找工作。使用這套工具的 job-search 技能、
+> 我的 profile 和搜尋條件；不清楚的偏好和執行時間請先問我。請先給我入圍名單，
+> 等我選擇後才儲存職缺，不要自動申請。
+
+Codex 可參考已儲存的個人資料和相關對話；長期偏好請寫進
+`profile/search-contract.md`，讓之後每次執行都讀得到。請 Codex 確認任務已建立，
+並到 **Scheduled** 查看。僅限裝置的任務依賴該裝置，請在 Codex 確認執行條件。
+詳見[排程指南](docs/browser-and-scheduling-tips.md)。
+
+**另一個方法：Windows 工作排程器**
 
 ```powershell
 powershell -ExecutionPolicy Bypass -File scripts\register-weekly-search.ps1

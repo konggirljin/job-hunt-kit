@@ -2,7 +2,7 @@
 
 Two optional power-ups: driving the browser with your agent (Codex-native
 Chrome control), and running the job-search sweep automatically every week
-via Windows Task Scheduler.
+via Codex Scheduled or Windows Task Scheduler.
 
 ---
 
@@ -69,7 +69,24 @@ Practical setup notes:
 
 ---
 
-## 2. Weekly scheduled sweep (Windows)
+## 2. Weekly scheduled sweep (Codex Scheduled)
+
+Open this workspace in Codex and ask it to set up a recurring task. For example:
+
+> Set up a weekly job search in Codex Scheduled. Read the job-search skill,
+> my profile and search contract, and check existing saved jobs for duplicates.
+> Ask me about missing preferences and the day, time and time zone. Present a
+> shortlist with links and fit notes; don't save or apply until I choose.
+
+The agent should use available profile files and relevant conversation context,
+ask when essential preferences are unclear, and keep durable search criteria in
+`profile/search-contract.md` so future runs do not depend on chat history. Ask
+Codex to confirm the schedule and check it under **Scheduled**. Availability and
+execution requirements depend on the task and environment; a device-only task
+depends on that device. Scheduled searches can encounter login walls or other
+access limits, which should be reported in the results.
+
+## 3. Weekly scheduled sweep (Windows Task Scheduler)
 
 ### What you get
 
